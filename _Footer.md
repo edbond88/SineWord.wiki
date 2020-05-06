@@ -1,0 +1,1 @@
+[All list](https://github.com/edbond88/SineWord/wiki/)
